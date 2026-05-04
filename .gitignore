@@ -1,0 +1,18 @@
+# node
+node_modules/
+dist/
+
+# python
+__pycache__/
+*.pyc
+.env
+
+# model files (optional but recommended)
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
